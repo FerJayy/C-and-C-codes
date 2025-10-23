@@ -1,0 +1,1 @@
+Consume the newline character after reading A
